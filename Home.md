@@ -5,4 +5,4 @@ This will serve as an informal space for capturing best practices during Alpha t
 
 First alpha installer - only works with ArcGIS 10.4.x (not 10.3 or below):
 
-https://github.com/Innovate-Inc/EMEMetadataToolKit/files/590779/emetoolkit_10.4x_installer.msi.zip
+[emetoolkit_10.4x_installer.msi.zip](https://github.com/Innovate-Inc/EMEMetadataToolKit/files/590779/emetoolkit_10.4x_installer.msi.zip)
