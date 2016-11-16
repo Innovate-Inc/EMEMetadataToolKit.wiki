@@ -5,7 +5,7 @@ This will serve as an informal space for capturing best practices during Alpha t
 
 Alpha installer - for ArcGIS 10.4.x:
 
-[emetoolkit_10.4x_installer.msi.zip](https://github.com/Innovate-Inc/EMEMetadataToolKit/files/590779/emetoolkit_10.4x_installer.msi.zip)
+[emetoolkit_10.4x_installer-0.9.8.zip](https://github.com/Innovate-Inc/EMEMetadataToolKit/files/596161/emetoolkit_10.4x_installer-0.9.8.zip)
 
 Alpha installer - for ArcGIS 10.3.x and earlier:
 
