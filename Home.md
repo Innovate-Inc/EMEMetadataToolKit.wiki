@@ -14,3 +14,9 @@ Alpha installer - for ArcGIS 10.3.x and earlier:
 Once installed you will find the "EPA Metadata Specification..." in ArcCatalog Options >> Metadata. Selecting this stylesheet will enable the EME functionality in the normal ArcCatalog metadata editing interface.
 
 A shortcut to the "EME Database Manager" is installed to your Programs Folder under EME Toolkit. (Start Menu >> Programs >> EME Toolkit) 
+
+
+***
+Patch Notes:
+
+Version 0.9.8 - Fix Issue #69 EME 5.0 alpha crashes ArcCatalog
