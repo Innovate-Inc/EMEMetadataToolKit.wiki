@@ -19,5 +19,8 @@ A shortcut to the "EME Database Manager" is installed to your Programs Folder un
 
 ***
 Patch Notes:
-
-Version 0.9.8 - Fix Issue #69 EME 5.0 alpha crashes ArcCatalog
+v0.9.8-alpha.10 - Fix typo in code
+v0.9.8-alpha.9 - Fix Keywords "load defaults" and EMEdb Manager "Defaults" checkbox behavior
+v0.9.8-alpha.8 - Fix typo: EPA Metadata Specification NAP ISO19115 2003
+v0.9.8-alpha.7 - Update installer to copy contacts.xml if not found
+v0.9.8-alpha.6 - Fix Issue #69 EME 5.0 alpha crashes ArcCatalog
