@@ -1,6 +1,6 @@
 Welcome to the EME Metadata ToolKit wiki!
 
-This will serve as an informal space for capturing best practices during testing - the production release will be hosted in EPA's GitHub account. Please submit bugs via issues.
+This will serve as an informal space for capturing best practices during testing - the production release will be hosted in EPA's GitHub account. Please submit bugs by creating a new "Issue" on the issues tab.
 
 Current versions can be found on the main page under [**_releases_**](https://github.com/Innovate-Inc/EMEMetadataToolKit/releases). Please be sure to download the installation file that corresponds to the version of ArcGIS you have installed (ArcGIS 10.3 uses a different version of .NET than ArcGIS 10.4).
 
